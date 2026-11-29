@@ -18,3 +18,4 @@
 | #14 | 2026-11-27 | 1.09r–1.09u | reels/2026-11-27_devlog14.mp4 | raw/pc/ build folders 1.09r–1.09u | none (no baked-in music; player to add a trending sound in the app) | 18193813147414866 |
 | #15 | 2026-11-28 | 1.09v–1.09y | reels/2026-11-28_devlog15.mp4 | raw/pc/ build folders 1.09v–1.09y | style: seed=2026112838 mood=drop bpm=148 key=-4 scale=2 prog=2 lead=saw bass=wobble/wobble arp=down/sq25 drums=halfdrop/off form=ABAC echo=0.0 drop_at=9.73 | 17943203094403962 |
 | #16 | 2026-11-28 | 1.09z–1.10c | reels/2026-11-28_devlog16.mp4 | raw/pc/ build folders 1.09z–1.10c | none (no baked-in music; player to add a trending sound in the app) | 18080638571488904 |
+| #17 | 2026-11-28 | 1.10d–1.10g | reels/2026-11-28_devlog17.mp4 | raw/pc/ build folders 1.10d–1.10g | style: seed=2026112835 mood=village bpm=107 key=+5 scale=0 prog=0 lead=flute bass=tri/held arp=chords/pluck drums=folk/off form=ABAC echo=0.25 low | 17996777760026909 |
